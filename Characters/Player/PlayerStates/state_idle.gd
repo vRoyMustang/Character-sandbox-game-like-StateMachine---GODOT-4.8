@@ -3,19 +3,19 @@ extends PlayerBaseState
 #---------------------------------------------------------------------------------------------------
 
 func enter() -> void:
-	pass
+	print("ENTRANDO AL IDLE STATE")
+	player_node.velocity = Vector2.ZERO
 
 #---------------------------------------------------------------------------------------------------
 
 func on_process(_delta: float) -> void:
-	print("MOUSE_POSITION: ", player_node.get_mouse_input())
-	print("INPUT: ", player_node.get_move_input())
-	
+	pass
 
 #---------------------------------------------------------------------------------------------------
 
 func on_physics_process(_delta: float) -> void:
-	pass
+	if player_node.get_move_input() != Vector2.ZERO:
+		state_machine.change_to(PlayerStates.MoveState)
 
 #---------------------------------------------------------------------------------------------------
 

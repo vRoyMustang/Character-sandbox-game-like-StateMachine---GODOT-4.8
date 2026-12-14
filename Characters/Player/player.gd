@@ -5,8 +5,9 @@ extends CharacterBody2D
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @export var stats: PlayerStats
 
-var move_direction: Vector2i
-var mouse_direction: Vector2
+var facing_direction: Vector2i = Vector2i.DOWN
+var mouse_direction: Vector2 = Vector2.DOWN
+var move_direction: Vector2 = Vector2.DOWN
 
 ## Direccion (redondeada a -1, 0 o 1) -> animacion. Usa tus constantes de PlayerAnimations tal cual.
 var _idle_anims: Dictionary = {
@@ -23,21 +24,41 @@ var _move_anims: Dictionary = {
 	Vector2i(1, 0): PlayerAnimations.MoveRight,
 }
 
+
 #---------------------------------------------------------------------------------------------------
+
 
 func _ready() -> void:
 	stats.setup_stats()
 
 
 func _process(delta: float) -> void:
-	get_mouse_input()
+	_update_input()
+
+
+func _update_input() -> void:
 	get_move_input()
-	
-	print("MOUSE_POSITION: ", get_mouse_input())
+	get_mouse_input()
+	get_facing_direction(get_mouse_input())
+
 
 #---------------------------------------------------------------------------------------------------
 
-## Actualiza en que direccion miramos dependiendo de hacia donde apuntamos el mouse
+
+func get_facing_direction(mouse_dir: Vector2) -> Vector2i:
+	if abs(mouse_dir.x) > abs(mouse_dir.y):
+		if mouse_dir.x > 0:
+			facing_direction = Vector2.RIGHT
+		else:
+			facing_direction = Vector2.LEFT
+	else:
+		if mouse_dir.y > 0:
+			facing_direction = Vector2.DOWN
+		else:
+			facing_direction = Vector2.UP
+	return facing_direction
+
+
 func get_mouse_input() -> Vector2:
 	mouse_direction = (get_global_mouse_position() - global_position).normalized()
 	return mouse_direction
