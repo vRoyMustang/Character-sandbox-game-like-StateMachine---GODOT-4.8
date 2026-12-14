@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MapConfig" format=3 uid="uid://cmqtw11ywnq40"]
+
+[ext_resource type="Script" uid="uid://jvietudajpve" path="res://WorldGeneration/biome_data.gd" id="1_bfm7l"]
+[ext_resource type="Script" uid="uid://b5febvi7nwy77" path="res://WorldGeneration/map_config.gd" id="2_bn1v1"]
+[ext_resource type="Resource" uid="uid://2lgvnljwo8a3" path="res://Data/Biomes/dirt_fields.tres" id="2_f1px1"]
+[ext_resource type="Resource" uid="uid://igpjxsyqh0r4" path="res://Data/Biomes/desert.tres" id="3_hel0c"]
+[ext_resource type="Resource" uid="uid://b7nos63obojto" path="res://Data/Biomes/tundra.tres" id="4_rrq57"]
+[ext_resource type="Resource" uid="uid://75xnkgwua4v5" path="res://Data/Biomes/meadow.tres" id="6_qboib"]
+
+[resource]
+script = ExtResource("2_bn1v1")
+spawn_biome = ExtResource("6_qboib")
+biomes = Array[ExtResource("1_bfm7l")]([ExtResource("2_f1px1"), ExtResource("3_hel0c"), ExtResource("4_rrq57")])
+border_warp_frequency = 0.025
+metadata/_custom_type_script = "uid://b5febvi7nwy77"
