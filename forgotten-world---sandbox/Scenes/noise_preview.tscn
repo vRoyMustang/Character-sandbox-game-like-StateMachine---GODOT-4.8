@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bxgreq1dbk2pe"]
+
+[ext_resource type="Script" uid="uid://b8rxelibhsawc" path="res://noise_preview.gd" id="1_p6nq5"]
+
+[node name="NoisePreview" type="Node" unique_id=1651120035]
+script = ExtResource("1_p6nq5")
+wall_threshold = 0.145
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=756287378]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
