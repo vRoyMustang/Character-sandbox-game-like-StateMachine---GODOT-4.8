@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://bsyp47ex1etft"]
-
-[ext_resource type="Script" uid="uid://c4v2r7ft5kfr3" path="res://generator_test.gd" id="1_itjfa"]
-
-[node name="GeneratorTest" type="Node" unique_id=1904806726]
-script = ExtResource("1_itjfa")
