@@ -4,27 +4,20 @@ extends Resource
 ## PLAYER BASIC OMNI-DIRECTIONAL ANIMATIONS --------------------------------------------------------
 
 #region - IDLE ANIMATIONS
-const IdleUp: StringName = "IdleUp"
-const IdleDown: StringName = "IdleDown"
-const IdleLeft: StringName = "IdleLeft"
-const IdleRight: StringName = "IdleRight"
+const IdleUp: StringName = "idle_up"
+const IdleDown: StringName = "idle_down"
+const IdleLeft: StringName = "idle_left"
+const IdleRight: StringName = "idle_right"
 
-const IdleRightUp: StringName = "IdleRightUp"
-const IdleRightDown: StringName = "IdleRightDown"
-const IdleLeftUp: StringName = "IdleLeftUp"
-const IdleLeftDown: StringName = "IdleLeftDown"
 #endregion
 
-#region - MOVE ANIMATIONS
-const MoveUp: StringName = "MoveUp"
-const MoveDown: StringName = "MoveDown"
-const MoveLeft: StringName = "MoveLeft"
-const MoveRight: StringName = "MoveRight"
 
-const MoveRightUp: StringName = "MoveRightUp"
-const MoveRightDown: StringName = "MoveRightDown"
-const MoveLeftUp: StringName = "MoveLeftUp"
-const MoveLeftDown: StringName = "MoveLeftDown"
+#region - MOVE ANIMATIONS
+const MoveUp: StringName = "walk_up"
+const MoveDown: StringName = "walk_down"
+const MoveLeft: StringName = "walk_left"
+const MoveRight: StringName = "walk_right"
+
 #endregion
 
 ## -------------------------------------------------------------------------------------------------

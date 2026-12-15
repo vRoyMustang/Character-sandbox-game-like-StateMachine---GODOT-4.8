@@ -63,6 +63,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func change_to(new_state: StringName) -> void:
 	if !states.has(new_state):
 		push_error("ESTADO ", new_state ," NO ENCONTRADO REVISAR HIJOS DEL STATEMACHINE")
+		return
 	
 	var next_state: StateBase = states[new_state]
 	
