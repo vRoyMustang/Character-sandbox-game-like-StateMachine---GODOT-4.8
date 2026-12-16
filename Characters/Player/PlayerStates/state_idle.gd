@@ -9,12 +9,12 @@ func enter() -> void:
 #---------------------------------------------------------------------------------------------------
 
 func on_process(_delta: float) -> void:
-	pass
+	player_node.play_body(&"idle")
 
 #---------------------------------------------------------------------------------------------------
 
 func on_physics_process(_delta: float) -> void:
-	if player_node.get_move_input() != Vector2.ZERO:
+	if player_node.move_direction != Vector2.ZERO:
 		state_machine.change_to(PlayerStates.MoveState)
 
 #---------------------------------------------------------------------------------------------------
